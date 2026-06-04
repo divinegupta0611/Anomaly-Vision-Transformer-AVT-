@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Large local data/runtime noise
+data/
+artifacts/*
+!artifacts/checkpoints/
+!artifacts/checkpoints/best_model.pt
+
+# Ignore heavy embeddings to stay under Hugging Face 1GB limit
+artifacts/features/
+*.npy
+
+# Notebook/runtime cache files
+**/.ipynb_checkpoints/
+
+# Generated runtime files
+*.log
+
+# Desktop packaging outputs
+build/
+dist/
+release/
+installer_test/
